@@ -2,7 +2,7 @@
 
 # Prompting Tests für LLMs
 
-27 anspruchsvolle Prompts zum Testen von LLMs, Coding Agents und agentischen Modellen.
+28 anspruchsvolle Prompts zum Testen von LLMs, Coding Agents und agentischen Modellen.
 
 ---
 
@@ -1318,3 +1318,8 @@ Zero-Shot-Prompt: Ein eigener Roboterarm mit Greifer, in Blender designt und in 
 
 [Vollständigen deutschen Prompt öffnen](prompts/27-robodojo-roboterarm-blender-mujoco.md)
 
+## 28. Drachen-Stadtverteidigung in der Unreal Engine
+
+Zero-Shot-Prompt: Ein spielbares Third-Person-Actionspiel in der Unreal Engine. Als blauer Drache verteidigt man eine Stadt mit chinesischem Kaiserpalast gegen Wellen roter Drachen, löscht Brände mit dem Wasserstrahl und entscheidet laufend zwischen Kampf und Löschen. Mit Spieltest und Kritiker-Schleife bis über 8,5 von 10. Woher die 3D-Modelle kommen (Blender, Import, Generator), trägt man vor dem Start in einen Platzhalter ein.
+
+[Vollständigen deutschen Prompt öffnen](prompts/28-drachen-stadtverteidigung-unreal.md)
