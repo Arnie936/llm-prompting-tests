@@ -1,6 +1,6 @@
 # Prompting Tests für LLMs
 
-33 anspruchsvolle Prompts zum Testen von LLMs, Coding Agents und agentischen Modellen.
+34 anspruchsvolle Prompts zum Testen von LLMs, Coding Agents und agentischen Modellen.
 
 ---
 
@@ -251,3 +251,11 @@ Ein kurzes Video zeigt Kreuzheben mit 250 kg aus der Ich-Perspektive. Das Modell
 Das Modell hat zehn Minuten Zeit, um seine wichtigsten Fähigkeiten anhand offizieller Quellen zu recherchieren und in einer eigenen YouTube-Demo zu zeigen.
 
 [Vollständigen deutschen Prompt öffnen](prompts/33-selbstvorstellung-time-prompting.md)
+
+---
+
+## 34. VFX-Sequenz einer Raumstation in C++
+
+Eine originelle VFX-Sequenz in Kinoqualität. Simulation und Raumstation entstehen von Grund auf in C++, gerendert in maximaler Qualität auf einer RTX 5090. Zusätzliche Software, Bibliotheken und Tools sind erlaubt.
+
+[Vollständigen deutschen Prompt öffnen](prompts/34-raumstation-vfx-sequenz-cpp.md)
