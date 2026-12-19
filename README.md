@@ -1,6 +1,6 @@
 # Prompting Tests für LLMs
 
-34 anspruchsvolle Prompts zum Testen von LLMs, Coding Agents und agentischen Modellen.
+35 anspruchsvolle Prompts zum Testen von LLMs, Coding Agents und agentischen Modellen.
 
 ---
 
@@ -259,3 +259,11 @@ Das Modell hat zehn Minuten Zeit, um seine wichtigsten Fähigkeiten anhand offiz
 Eine originelle VFX-Sequenz in Kinoqualität. Simulation und Raumstation entstehen von Grund auf in C++, gerendert in maximaler Qualität auf einer RTX 5090. Zusätzliche Software, Bibliotheken und Tools sind erlaubt.
 
 [Vollständigen deutschen Prompt öffnen](prompts/34-raumstation-vfx-sequenz-cpp.md)
+
+---
+
+## 35. Geschriebenes Wort am Ton erkennen
+
+Zwei kurze Videos zeigen nur Hand und Stift, nicht das Papier. Das Modell soll allein aus Stiftbewegung und Kratzgeräuschen herausfinden, welches Wort geschrieben wurde: einmal in Druckschrift, einmal in Schreibschrift. Videos und Lösungsfotos liegen im Repo.
+
+[Vollständigen deutschen Prompt öffnen](prompts/35-schrift-am-ton-erkennen.md)
