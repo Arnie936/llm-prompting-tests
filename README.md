@@ -1,6 +1,6 @@
 # Prompting Tests für LLMs
 
-35 anspruchsvolle Prompts zum Testen von LLMs, Coding Agents und agentischen Modellen.
+36 anspruchsvolle Prompts zum Testen von LLMs, Coding Agents und agentischen Modellen.
 
 ---
 
@@ -267,3 +267,11 @@ Eine originelle VFX-Sequenz in Kinoqualität. Simulation und Raumstation entsteh
 Zwei kurze Videos zeigen nur Hand und Stift, nicht das Papier. Das Modell soll allein aus Stiftbewegung und Kratzgeräuschen herausfinden, welches Wort geschrieben wurde: einmal in Druckschrift, einmal in Schreibschrift. Videos und Lösungsfotos liegen im Repo.
 
 [Vollständigen deutschen Prompt öffnen](prompts/35-schrift-am-ton-erkennen.md)
+
+---
+
+## 36. Lippenlesen und Untertitel
+
+Zwei Clips ohne Ton, einer auf Hochdeutsch, einer im Dialekt. Das Modell soll von den Lippen ablesen, was gesagt wird, und das Gesagte als Untertitel ins Video einbauen. Die Lösungen mit Originalton liegen im Repo.
+
+[Vollständigen deutschen Prompt öffnen](prompts/36-lippenlesen-untertitel.md)

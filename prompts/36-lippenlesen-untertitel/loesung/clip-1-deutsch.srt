@@ -1,0 +1,8 @@
+1
+00:00:00,080 --> 00:00:01,320
+Ich bin total gespannt,
+
+2
+00:00:01,320 --> 00:00:03,440
+ob das Ganze wirklich funktioniert.
+
