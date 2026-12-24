@@ -1,6 +1,6 @@
 # Prompting Tests für LLMs
 
-36 anspruchsvolle Prompts zum Testen von LLMs, Coding Agents und agentischen Modellen.
+37 anspruchsvolle Prompts zum Testen von LLMs, Coding Agents und agentischen Modellen.
 
 ---
 
@@ -275,3 +275,11 @@ Zwei kurze Videos zeigen nur Hand und Stift, nicht das Papier. Das Modell soll a
 Zwei Clips ohne Ton, einer auf Hochdeutsch, einer im Dialekt. Das Modell soll von den Lippen ablesen, was gesagt wird, und das Gesagte als Untertitel ins Video einbauen. Die Lösungen mit Originalton liegen im Repo.
 
 [Vollständigen deutschen Prompt öffnen](prompts/36-lippenlesen-untertitel.md)
+
+---
+
+## 37. Ambigramm für „Jürgen“
+
+Ein einziger Schriftzug soll vor und nach einer Drehung um 180° als „Jürgen“ lesbar sein. Die besondere Herausforderung sind die beiden Punkte über dem ü.
+
+[Vollständigen deutschen Prompt öffnen](prompts/37-ambigramm-juergen.md)
