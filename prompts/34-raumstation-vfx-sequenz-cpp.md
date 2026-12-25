@@ -1,11 +1,7 @@
 # VFX-Sequenz einer Raumstation in C++
 
 ```text
-Erstelle eine originelle VFX-Sequenz des Todessterns in Kinoqualität.
-
-Entwickle sowohl die Simulation als auch die Raumstation selbst von Grund auf in C++.
-
-Ränder mit maximaler qualität auf meiner 5090er.
-
-Du darfst jede beliebige zusätzliche Software, Bibliotheken und Tools verwenden.
+Create an original, film-quality VFX sequence of the Death Star.
+Build the simulation and the station itself from scratch in C++.
+You may use any other software, libraries and tools you like.
 ```

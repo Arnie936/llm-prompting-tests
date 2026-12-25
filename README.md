@@ -256,9 +256,9 @@ Das Modell hat zehn Minuten Zeit, um seine wichtigsten Fähigkeiten anhand offiz
 
 ## 34. VFX-Sequenz einer Raumstation in C++
 
-Eine originelle VFX-Sequenz in Kinoqualität. Simulation und Raumstation entstehen von Grund auf in C++, gerendert in maximaler Qualität auf einer RTX 5090. Zusätzliche Software, Bibliotheken und Tools sind erlaubt.
+Eine originelle VFX-Sequenz des Todessterns in Kinoqualität. Simulation und Raumstation entstehen von Grund auf in C++. Zusätzliche Software, Bibliotheken und Tools sind erlaubt.
 
-[Vollständigen deutschen Prompt öffnen](prompts/34-raumstation-vfx-sequenz-cpp.md)
+[Vollständigen englischen Prompt öffnen](prompts/34-raumstation-vfx-sequenz-cpp.md)
 
 ---
 
